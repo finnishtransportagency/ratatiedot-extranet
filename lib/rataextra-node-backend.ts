@@ -96,7 +96,7 @@ export class RatatietoNodeBackendConstruct extends Construct {
       instanceType: InstanceType.of(InstanceClass.T3, InstanceSize.SMALL),
       // AWS Marketplace image:
       // CIS Amazon Linux 2023 Benchmark - Level 1 - v12 -prod-fvm47vekg24oc
-      machineImage: MachineImage.genericLinux({ 'eu-west-1': 'ami-0abd999432557f3df' }),
+      machineImage: MachineImage.genericLinux({ 'eu-west-1': 'ami-0c896446989ae5f2f' }),
       allowAllOutbound: true,
       role: asgRole,
       healthChecks: HealthChecks.withAdditionalChecks({
