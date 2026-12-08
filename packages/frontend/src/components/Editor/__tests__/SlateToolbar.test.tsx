@@ -73,8 +73,8 @@ describe('SlateToolbar component', () => {
     const save = screen.getByRole('button', { name: /Tallenna/i });
     expect(reject).toBeDisabled();
     expect(save).toBeDisabled();
-    expect(reject.querySelector('[data-testid="DeleteIcon"]')).toBeInTheDocument();
-    expect(save.querySelector('[data-testid="SaveAltIcon"]')).toBeInTheDocument();
+    expect(reject.querySelector('[data-testid="ClearIcon"]')).toBeInTheDocument();
+    expect(save.querySelector('[data-testid="UploadIcon"]')).toBeInTheDocument();
     expect(screen.getByText('Tallentamattomat muutokset: 0')).toBeInTheDocument();
   });
 });
