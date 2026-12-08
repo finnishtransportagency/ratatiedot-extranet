@@ -22,6 +22,8 @@ import { scheduleBaliseDownloads } from '../../utils/baliseDownload';
 import { canUnlockBalises } from '../../utils/balisePermissions';
 import { useBalisePermissions } from '../../contexts/BalisePermissionsContext';
 import { BalisePermissionGuard } from '../../components/BalisePermissionGuard';
+import { AlertContainer } from '../../../../components/AlertContainer/AlertContainer';
+import { AppWideAlertMessage } from '../../../../constants/AlertMessages';
 
 const SELECTED_SECTIONS_STORAGE_KEY = 'baliseSelectedSections';
 
@@ -422,6 +424,8 @@ export const BaliseListPage: React.FC = () => {
         {isBackgroundLoading && (
           <LinearProgress sx={{ position: 'absolute', top: 0, left: 0, right: 0, zIndex: 1000 }} />
         )}
+        {/* TEMPORARY NOTIFICATION BANNER - remove manually later */}
+        <AlertContainer message={AppWideAlertMessage} severity="error" />
         {/* TEMPORARY NOTIFICATION BANNER - remove manually later */}
         {permissions?.canWrite && (
           <Alert severity="warning" sx={{ mb: 1 }}>
