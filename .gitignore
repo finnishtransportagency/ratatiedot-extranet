@@ -49,3 +49,6 @@ cdk.rataextra
 # Prisma generated client
 packages/server/generated/
 packages/node-server/generated/
+
+# Agent files
+prompts
