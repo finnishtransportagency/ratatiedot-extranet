@@ -44,7 +44,7 @@ interface RatatietoNodeBackendStackProps extends StackProps {
   readonly securityGroup?: ISecurityGroup;
 }
 
-const NODE_VERSION: string = 'v22.23.4'; //Include the v in the version string, as it is used in the path to the node binary
+const NODE_VERSION: string = 'v22.23.5'; //Include the v in the version string, as it is used in the path to the node binary
 
 // TODO: env parameters
 export class RatatietoNodeBackendConstruct extends Construct {
