@@ -54,7 +54,7 @@ export class RataExtraBastionStack extends Stack {
       instanceType: InstanceType.of(InstanceClass.T2, InstanceSize.SMALL),
       // AWS Marketplace image:
       // CIS Amazon Linux 2023 Benchmark - Level 1 - v12 -prod-fvm47vekg24oc
-      machineImage: MachineImage.genericLinux({ 'eu-west-1': 'ami-0c896446989ae5f2f' }),
+      machineImage: MachineImage.genericLinux({ 'eu-west-1': 'ami-01b1a9dacbea47a73' }),
       role: bastionRole,
       userData,
     });
