@@ -153,7 +153,7 @@ export class RataExtraBackendStack extends NestedStack {
       },
       initialPolicy: [],
       bundling: {
-        target: 'node22',
+        target: 'node26',
         format: OutputFormat.ESM,
         minify: false,
         sourceMap: false,
@@ -893,7 +893,7 @@ export class RataExtraBackendStack extends NestedStack {
     securityGroups,
     memorySize = 1024,
     timeout = Duration.seconds(30),
-    runtime = Runtime.NODEJS_22_X,
+    runtime = Runtime.NODEJS_26_X,
     logRetention = RetentionDays.SIX_MONTHS,
     handler = 'handleRequest',
     environment = {},

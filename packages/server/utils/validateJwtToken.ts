@@ -1,9 +1,9 @@
 import JWT, { JwtPayload } from 'jsonwebtoken';
 import Axios from 'axios';
 import { log } from './logger';
-import { createPublicKey } from 'crypto';
+import { createPublicKey, JsonWebKeyInput } from 'crypto';
 
-function jwkToPem(webKey: string | Buffer) {
+function jwkToPem(webKey: NonNullable<JsonWebKeyInput['key']>) {
   const pubKey = createPublicKey({
     key: webKey,
     format: 'jwk',

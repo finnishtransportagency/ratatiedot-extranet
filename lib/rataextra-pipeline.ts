@@ -102,7 +102,7 @@ export class RataExtraPipelineStack extends Stack {
           phases: {
             install: {
               'runtime-versions': {
-                nodejs: '22',
+                nodejs: '26',
               },
             },
           },

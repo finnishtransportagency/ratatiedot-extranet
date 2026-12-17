@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import JWT from 'jsonwebtoken';
-import { generateKeyPairSync } from 'crypto';
+import { generateKeyPairSync, KeyObject } from 'crypto';
 
 // Mock Axios
 vi.mock('axios', () => ({
@@ -40,11 +40,7 @@ function generateTestKeyPair(kid: string) {
   };
 }
 
-function createTestToken(
-  payload: Record<string, unknown>,
-  privateKey: ReturnType<typeof generateKeyPairSync>['privateKey'],
-  kid: string,
-) {
+function createTestToken(payload: Record<string, unknown>, privateKey: KeyObject, kid: string) {
   return JWT.sign(payload, privateKey, {
     algorithm: 'RS256',
     keyid: kid,

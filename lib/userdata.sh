@@ -19,12 +19,15 @@ echo "Current date and time: $current_date_time"
 
 export HOME=/home/ec2-user
 
+# Node >= 25 Linux binaries need libatomic
+dnf install -y libatomic
+
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.4/install.sh | bash
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
-nvm install v22.23.5
-nvm use v22.23.5
+nvm install v26.12.1
+nvm use v26.12.1
 npm install -g npm@12.0.2 
 nvm -v
 node -v

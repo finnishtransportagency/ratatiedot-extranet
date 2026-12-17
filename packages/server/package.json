@@ -33,7 +33,7 @@
     "@types/busboy": "1.5.4",
     "@types/jsonwebtoken": "9.0.10",
     "@types/jwk-to-pem": "2.0.3",
-    "@types/node": "22.19.7",
+    "@types/node": "26.6.12",
     "prisma": "7.3.0",
     "vitest": "4.0.15"
   }
