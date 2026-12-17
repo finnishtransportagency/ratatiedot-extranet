@@ -26,8 +26,8 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.4/install.sh | bash
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
-nvm install v26.12.1
-nvm use v26.12.1
+nvm install v26.14.0
+nvm use v26.14.0
 npm install -g npm@12.0.2 
 nvm -v
 node -v
