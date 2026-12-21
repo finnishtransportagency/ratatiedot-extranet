@@ -75,7 +75,7 @@ export const ProtectedPage = ({ children }: Props) => {
         <DesktopAppBar />
         <ContentWrapper openedit={openEdit} opentoolbar={openToolbar}>
           {/* TEMPORARY NOTIFICATION BANNER - remove manually later */}
-          <AlertContainer message={AppWideAlertMessage} severity="error" />
+          {AppWideAlertMessage && <AlertContainer message={AppWideAlertMessage} severity="error" />}
           <Banner />
           <PageTitle routerName={categoryRouteName} />
           {hasConfidentialContent && (

@@ -425,7 +425,7 @@ export const BaliseListPage: React.FC = () => {
           <LinearProgress sx={{ position: 'absolute', top: 0, left: 0, right: 0, zIndex: 1000 }} />
         )}
         {/* TEMPORARY NOTIFICATION BANNER - remove manually later */}
-        <AlertContainer message={AppWideAlertMessage} severity="error" />
+        {AppWideAlertMessage && <AlertContainer message={AppWideAlertMessage} severity="error" />}
         {/* TEMPORARY NOTIFICATION BANNER - remove manually later */}
         {permissions?.canWrite && (
           <Alert severity="warning" sx={{ mb: 1 }}>
