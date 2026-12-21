@@ -74,8 +74,8 @@ export const ProtectedPage = ({ children }: Props) => {
       <Box sx={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
         <DesktopAppBar />
         <ContentWrapper openedit={openEdit} opentoolbar={openToolbar}>
-          {/* TEMPORARY NOTIFICATION BANNER - remove manually later */}
-          <AlertContainer message={AppWideAlertMessage} severity="error" />
+          {/* APP WIDE ALERT */}
+          {AppWideAlertMessage && <AlertContainer message={AppWideAlertMessage} severity="error" />}
           <Banner />
           <PageTitle routerName={categoryRouteName} />
           {hasConfidentialContent && (
