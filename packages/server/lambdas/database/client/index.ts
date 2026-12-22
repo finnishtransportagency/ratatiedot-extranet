@@ -31,6 +31,7 @@ export class DatabaseClient {
     }
     const adapter = new PrismaPg({
       connectionString: DATABASE_URL,
+      ssl: isLocalDatabaseConnection ? false : { rejectUnauthorized: false },
     });
     return new PrismaClient({ adapter });
   }
